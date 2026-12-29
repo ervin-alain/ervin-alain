@@ -32,4 +32,4 @@ Assistive Robotics · Human-Robot Interaction · Internet of Robotic Things (IoR
 
 [ORCID · 0009-0002-9626-3413](https://orcid.org/0009-0002-9626-3413) · [Lattes · 1692285115716301](http://lattes.cnpq.br/1692285115716301) · [Scopus Author ID · 60381836300](https://www.scopus.com/authid/detail.uri?authorId=60381836300)
 
-[LinkedIn](https://www.linkedin.com/in/ervin-bolivar-huayhua-b348b8137) · [GitHub](https://github.com/EAI-IA) · [Email](mailto:e250091@dac.unicamp.br)
+[LinkedIn](https://www.linkedin.com/in/ervin-bolivar-huayhua-b348b8137) · [GitHub](https://github.com/ervin-alain) · [Email](mailto:e250091@dac.unicamp.br)
