@@ -10,11 +10,11 @@ Assistive Robotics · Human-Robot Interaction · Internet of Robotic Things (IoR
 
 ## Recognition
 
-**First place — PhyRC Challenge 2025**, organized by EmPRISE Lab, Cornell University, and sponsored by Kinova. The AdRoLab (UNICAMP) + H.IAAC team developed a hybrid approach using a Gaussian Mixture Model (GMM) for robotic dressing. The final stage took place at IEEE ICRA 2025.
+**First place (team) — PhyRC Challenge 2025**, an international assistive-robotics competition organised by the EmPRISE Lab (Cornell University) and sponsored by Kinova. The AdRoLab (UNICAMP) + H.IAAC team won it; I took part in a supporting role (final stage at IEEE ICRA 2025).
 
 ## Education
 
-- **Doctorate in Electrical Engineering**, UNICAMP · 2024–present
+- **Doctorate in Electrical Engineering**, UNICAMP · 2025–present
 - **Master's in Electrical Engineering**, UNICAMP · 2023–2025
 - **Electronic and Telecommunications Engineer**, Universidad Católica San Pablo (UCSP), Arequipa, Peru · 2014–2021
 
@@ -32,4 +32,4 @@ Assistive Robotics · Human-Robot Interaction · Internet of Robotic Things (IoR
 
 [ORCID · 0009-0002-9626-3413](https://orcid.org/0009-0002-9626-3413) · [Lattes · 1692285115716301](http://lattes.cnpq.br/1692285115716301) · [Scopus Author ID · 60381836300](https://www.scopus.com/authid/detail.uri?authorId=60381836300)
 
-[LinkedIn](https://www.linkedin.com/in/ervin-bolivar-h-b348b8137/) · [GitHub](https://github.com/EAI-IA) · [Email](mailto:e250091@dac.unicamp.br)
+[LinkedIn](https://www.linkedin.com/in/ervin-bolivar-huayhua-b348b8137) · [GitHub](https://github.com/EAI-IA) · [Email](mailto:e250091@dac.unicamp.br)
