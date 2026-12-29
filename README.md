@@ -1,4 +1,4 @@
-![Ervin Alain Bolivar Huayhua — AdRoLab, UNICAMP](./assets/banner.svg)
+![Ervin Alain Bolivar Huayhua — AdRoLab, UNICAMP](./assets/banner-robot.jpeg)
 
 # Ervin Alain Bolivar Huayhua
 
