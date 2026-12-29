@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" viewBox="0 0 1584 396">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111a1c"/><stop offset="1" stop-color="#090e10"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#a8c4c0" stop-opacity=".14"/><stop offset="1" stop-color="#a8c4c0" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1584" height="396" fill="url(#bg)"/>
+<ellipse cx="1340" cy="198" rx="380" ry="310" fill="url(#glow)"/>
+<g fill="none" stroke="#a8c4c0" stroke-width="1" opacity=".22">
+<circle cx="1340" cy="198" r="160"/><circle cx="1340" cy="198" r="110"/><circle cx="1340" cy="198" r="58"/>
+<path d="M1180 198h404M1340 0v396M1180 91l320 214M1180 305l320-214"/>
+<path d="M1180 247l50-37 84 24 91-94 118 32" stroke-width="1.5"/>
+</g>
+<g fill="#a8c4c0" opacity=".7"><circle cx="1230" cy="210" r="4"/><circle cx="1314" cy="234" r="4"/><circle cx="1405" cy="140" r="4"/></g>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="520" y="92" width="40" height="2" fill="#a8c4c0"/>
+<text x="520" y="130" fill="#c4d5d1" font-size="18" letter-spacing="3">ADROLAB  /  UNICAMP</text>
+<text x="520" y="192" fill="#f2f4f1" font-size="37" font-weight="600">Assistive Robotics &amp; AI Agents</text>
+<text x="520" y="238" fill="#d2dcd9" font-size="21">Multi-agent LLM systems for the Internet of Robotic Things</text>
+<text x="520" y="290" fill="#b8cbc7" font-size="18" letter-spacing="1">Human-Robot Interaction  ·  Semantic IoT  ·  LLMs</text>
+</g></svg>
